@@ -17,6 +17,8 @@ StacksAccess addresses critical barriers faced by 1.3 billion disabled individua
 
 ## 🚀 Quick Start
 
+Requires Node.js 18+.
+
 ### Install Dependencies
 ```bash
 npm install
@@ -32,6 +34,15 @@ npm run dev
 npm run build
 ```
 
+### Configuration
+Copy `.env.example` to `.env` and adjust the network, contract address and contract names.
+
+## 🧱 Tech Stack
+
+React 18, TypeScript, Vite, Tailwind CSS, Stacks.js (`@stacks/connect`, `@stacks/transactions`), Clarity smart contracts (Clarinet project, see `Clarinet.toml`).
+
+> Status: the UI in `src/App.tsx` is a front-end prototype with sample data. Wallet and contract calls are not yet wired up (see the commented example in `src/lib/stacks/contracts.ts`).
+
 ## 📝 Smart Contracts
 
 - `disability-credential.clar` - NFT credential system
@@ -41,9 +52,7 @@ npm run build
 
 ## 🔗 Links
 
-- **Live Demo**: [Your Vercel URL]
-- **Video**: [Your YouTube URL]
-- **Contracts**: [Testnet addresses]
+- Demo, video and testnet contract links: to be added.
 
 ## 📄 License
 

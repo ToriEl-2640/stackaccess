@@ -4,32 +4,32 @@
 // Note: For tablet deployment, you can use this as reference
 // Actual integration will be done through Hiro Platform or Stacks Explorer
 
-export const CONTRACT_ADDRESS = 'ST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGM';
+export const CONTRACT_ADDRESS = "ST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGM";
 
 export const CONTRACTS = {
-  CREDENTIAL: 'disability-credential',
-    MARKETPLACE: 'marketplace-escrow',
-      EMERGENCY: 'emergency-fund',
-        BOUNTY: 'bounty',
-        };
+  CREDENTIAL: "disability-credential",
+  MARKETPLACE: "marketplace-escrow",
+  EMERGENCY: "emergency-fund",
+  BOUNTY: "bounty",
+};
 
-        // Helper to convert STX amounts
-        export function microStxToStx(microStx: number): number {
-          return microStx / 1000000;
-          }
+// Helper to convert STX amounts
+export function microStxToStx(microStx: number): number {
+  return microStx / 1000000;
+}
 
-          export function stxToMicroStx(stx: number): number {
-            return Math.floor(stx * 1000000);
-            }
+export function stxToMicroStx(stx: number): number {
+  return Math.floor(stx * 1000000);
+}
 
-            export function formatStx(microStx: number): string {
-              return `${microStxToStx(microStx).toFixed(2)} STX`;
-              }
+export function formatStx(microStx: number): string {
+  return `${microStxToStx(microStx).toFixed(2)} STX`;
+}
 
-              // For full integration, install @stacks/connect and @stacks/transactions
-              // Then uncomment and use the functions below:
+// For full integration, install @stacks/connect and @stacks/transactions
+// Then uncomment and use the functions below:
 
-              /*
+/*
               import { openContractCall } from '@stacks/connect';
               import { uintCV, principalCV, stringAsciiCV } from '@stacks/transactions';
 
@@ -49,10 +49,10 @@ export const CONTRACTS = {
                                                   }
                                                   */
 
-                                                  export default {
-                                                    CONTRACT_ADDRESS,
-                                                      CONTRACTS,
-                                                        microStxToStx,
-                                                          stxToMicroStx,
-                                                            formatStx,
-                                                            };
+export default {
+  CONTRACT_ADDRESS,
+  CONTRACTS,
+  microStxToStx,
+  stxToMicroStx,
+  formatStx,
+};
